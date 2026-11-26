@@ -1,0 +1,18 @@
+[
+    {
+        "title": "3ltrs water",
+        "completed": true
+    },
+    {
+        "title": "excersice",
+        "completed": false
+    },
+    {
+        "title": "2 hours study",
+        "completed": true
+    },
+    {
+        "title": "learn new concept",
+        "completed": false
+    }
+]
